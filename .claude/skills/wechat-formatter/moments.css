@@ -1,0 +1,204 @@
+/*
+ * 朋友圈素材文章样式 - 手账日记风
+ * 温暖、自然、有生活气息
+ */
+
+/* ===== 容器 ===== */
+.moments-theme {
+    font-family:
+        "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #faf7f2;
+    color: #4a4a4a;
+    line-height: 1.9;
+    padding: 0;
+    position: relative;
+}
+
+/* 纸张纹理背景 */
+.moments-theme::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ===== 文章头部 ===== */
+.moments-header {
+    background: linear-gradient(180deg, #fdf5e6 0%, #faf7f2 100%);
+    text-align: center;
+    padding: 36px 24px 28px;
+    position: relative;
+    border-bottom: 1px dashed #e8dfd0;
+}
+
+.moments-header::before {
+    content: "✿";
+    display: block;
+    font-size: 20px;
+    color: #d4a574;
+    margin-bottom: 12px;
+    opacity: 0.7;
+}
+
+.moments-header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #5d4e37;
+    margin: 0 0 6px 0;
+    letter-spacing: 3px;
+}
+
+.moments-header .subtitle {
+    font-size: 13px;
+    color: #9b8b7a;
+    margin: 0;
+    font-style: italic;
+}
+
+/* ===== 内容区域 ===== */
+.moments-content {
+    padding: 20px 16px;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== 开场白样式 ===== */
+.intro-card {
+    background: #fffef9;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 24px;
+    border: 1px solid #ede6d9;
+    position: relative;
+}
+
+.intro-card::before {
+    content: "❝";
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    font-size: 24px;
+    color: #d4a574;
+    opacity: 0.4;
+    font-family: Georgia, serif;
+}
+
+/* ===== 标题样式（每条素材） ===== */
+.moments-theme h2 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #5d4e37;
+    margin: 28px 0 0 0;
+    padding: 16px 18px 14px;
+    background: linear-gradient(135deg, #fff9f0 0%, #fdf5e6 100%);
+    border-radius: 8px 8px 0 0;
+    border-left: 3px solid #d4a574;
+    position: relative;
+}
+
+.moments-theme h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 18px;
+    right: 18px;
+    height: 1px;
+    background: linear-gradient(90deg, #e8dfd0, transparent);
+}
+
+/* ===== 段落样式 ===== */
+.moments-theme p {
+    font-size: 15px;
+    color: #4a4a4a;
+    margin: 0;
+    padding: 14px 18px;
+    background: #fffef9;
+    text-align: justify;
+    letter-spacing: 0.3px;
+}
+
+/* ===== 引用样式（话术框） ===== */
+.moments-theme blockquote {
+    background: #fdf8f3;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin: 10px 18px;
+    border: none;
+    border-left: 2px solid #e8b89d;
+    position: relative;
+}
+
+.moments-theme blockquote::before {
+    content: "💬";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    font-size: 14px;
+}
+
+/* ===== 强调文字 ===== */
+.moments-theme strong {
+    color: #c17f59;
+    font-weight: 600;
+}
+
+.moments-theme em {
+    color: #7b9e89;
+    font-style: normal;
+    padding: 0 2px;
+}
+
+/* ===== 图片容器 ===== */
+.moments-theme img {
+    width: 100%;
+    display: block;
+    margin: 16px 0;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(93, 78, 55, 0.08);
+}
+
+/* ===== END标记 ===== */
+.end-mark {
+    text-align: center;
+    color: #b8a99a;
+    font-size: 12px;
+    letter-spacing: 6px;
+    padding: 24px 0;
+    margin-top: 8px;
+    background: #fffef9;
+    border-radius: 0 0 8px 8px;
+}
+
+/* ===== 底部装饰 ===== */
+.moments-footer {
+    text-align: center;
+    padding: 28px 20px;
+    margin-top: 20px;
+    border-top: 1px dashed #e8dfd0;
+    background: linear-gradient(0deg, #fdf5e6 0%, #faf7f2 100%);
+}
+
+.moments-footer::before {
+    content: "· · ·";
+    display: block;
+    color: #d4a574;
+    letter-spacing: 8px;
+    margin-bottom: 16px;
+    opacity: 0.6;
+}
+
+.moments-footer .author {
+    font-size: 13px;
+    color: #9b8b7a;
+    margin: 0;
+}
+
+.moments-footer .author strong {
+    color: #5d4e37;
+    font-weight: 500;
+}

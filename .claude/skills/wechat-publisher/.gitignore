@@ -1,0 +1,15 @@
+# 环境变量
+.env
+
+# Token 缓存
+.token_cache
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 测试文件
+test_*.py

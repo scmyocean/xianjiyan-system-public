@@ -1,0 +1,44 @@
+# 系统与缓存
+.DS_Store
+.bun/
+.opencode/
+node_modules/
+**/node_modules/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 密钥与环境变量
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secret
+*.token
+**/.token_cache
+!.env.example
+!**/.env.example
+
+# 本地工具配置
+.claude/settings.local.json
+
+# 业务与隐私数据（全部不公开）
+个人素材库/
+知识库/
+草稿文章/
+已发布/
+归档文件/
+图片资源/
+_协作文档/
+写作参考/爆款公众号文章参考/
+写作参考/先机哥个人简介.md
+
+# 运行产物与日志
+*.log
+backup.log
+
+# 编辑器配置
+.vscode/
+.idea/

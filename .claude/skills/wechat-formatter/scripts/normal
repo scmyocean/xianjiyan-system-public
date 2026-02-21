@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>格式化文章</title>
+<style>
+/* Nikkei 日経主题样式 */
+.nikkei-theme {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 10px 12px 20px 12px;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 15px;
+  line-height: 1.6 !important;
+  color: #1a1a1a !important;
+  background-color: #fff !important;
+  word-wrap: break-word;
+}
+
+.nikkei-theme h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000 !important;
+  line-height: 1.3 !important;
+  margin: 25px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #000;
+}
+
+.nikkei-theme h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c41230 !important;
+  line-height: 1.4 !important;
+  margin: 20px 0 12px;
+  padding-left: 10px;
+  border-left: 3px solid #c41230;
+}
+
+.nikkei-theme h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000 !important;
+  line-height: 1.4 !important;
+  margin: 18px 0 10px;
+  padding: 4px 8px;
+  background-color: #f5f5f5 !important;
+}
+
+.nikkei-theme h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333 !important;
+  line-height: 1.5 !important;
+  margin: 15px 0 8px;
+  text-decoration: underline;
+  text-decoration-color: #c41230;
+  text-underline-offset: 3px;
+}
+
+.nikkei-theme p {
+  margin: 12px 0 !important;
+  line-height: 1.6 !important;
+  color: #1a1a1a !important;
+  text-align: justify;
+}
+
+.nikkei-theme strong {
+  font-weight: 700;
+  color: #000 !important;
+  background-color: #fff3f3 !important;
+  padding: 0 2px;
+}
+
+.nikkei-theme em {
+  font-style: normal;
+  color: #c41230 !important;
+  font-weight: 600;
+}
+
+.nikkei-theme a {
+  color: #0066cc !important;
+  text-decoration: none;
+  border-bottom: 1px solid #0066cc;
+}
+
+.nikkei-theme blockquote {
+  margin: 16px 0;
+  padding: 10px 15px;
+  background-color: transparent !important;
+  border-left: 2px solid #c41230;
+  border-right: 2px solid #c41230;
+  color: #1a1a1a !important;
+  font-size: 14px;
+  line-height: 1.5 !important;
+}
+
+.nikkei-theme code {
+  font-family: "Courier New", monospace;
+  font-size: 13px;
+  padding: 2px 4px;
+  background-color: #f5f5f5 !important;
+  color: #c41230 !important;
+}
+
+.nikkei-theme img {
+  max-width: 100%;
+  max-height: 400px !important;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border: 1px solid #ddd;
+}
+
+.nikkei-theme table {
+  width: 100%;
+  margin: 20px 0;
+  border-collapse: collapse;
+  font-size: 14px;
+  border: 1px solid #000;
+}
+
+.nikkei-theme th {
+  background-color: #c41230 !important;
+  color: #fff !important;
+  padding: 8px 10px;
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid #c41230;
+}
+
+.nikkei-theme td {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  color: #1a1a1a !important;
+  background-color: #fff !important;
+}
+
+.nikkei-theme ul, .nikkei-theme ol {
+  margin: 12px 0;
+  padding-left: 25px;
+}
+
+.nikkei-theme li {
+  margin: 6px 0;
+  line-height: 1.6 !important;
+}
+
+</style>
+</head>
+<body>
+<div class="nikkei-theme">
+<div style="text-align: center; padding: 15px 0; background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-radius: 8px; margin-bottom: 20px;">
+  <p style="margin: 0; font-size: 14px; color: #666;">⭐ 设为星标,不错过每篇干货</p>
+  <p style="margin: 5px 0 0 0; font-size: 12px; color: #999;">点击上方"先机眼" → 右上角"···" → 设为星标</p>
+</div>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">Hi，我是先机哥。</p>
+
+<h2 style="font-size: 18px; font-weight: 700; color: #c41230; line-height: 1.4; margin: 20px 0 12px; padding-left: 10px; border-left: 3px solid #c41230;">客户看你，比你想的快得多</h2>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">心理学上有个说法，叫"七秒定律"。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">人跟人见面，前七秒就形成了第一印象。这个印象一旦形成，后面很难扭转。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">你以为客户在认真听你讲产品？</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">其实她在看你这个人。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">你的衣服整不整洁，头发乱不乱，说话利不利索，表情自不自然。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这些东西，她不会说出来，但心里全在打分。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">分数低了，后面你说什么都白搭。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我手上有个客户，50多岁，做生意的。他跟我说过一句话，我印象特别深。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">他说："小伙子，我见过的保险业务员太多了。有些人一进门，我就知道不会跟他买。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我问他为啥。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">他说："说不上来，就是感觉不对。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这个"感觉不对"，其实就是第一印象没过关。</p>
+
+<h2 style="font-size: 18px; font-weight: 700; color: #c41230; line-height: 1.4; margin: 20px 0 12px; padding-left: 10px; border-left: 3px solid #c41230;">四件事，决定客户对你的第一印象</h2>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我后来琢磨了一下，客户见你的时候，其实在看四件事。</p>
+
+<strong style="font-weight: 700; color: #000; background-color: #fff3f3; padding: 0 2px;">第一件：你干不干净。</strong>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这是最基本的，也是最容易丢分的。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">衣服有没有褶皱？头发有没有打理？指甲长不长？鞋子干不干净？</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">别觉得这些是小事。客户平时可能大大咧咧，但一到要掏钱的时候，就变成细节控了。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我认识一个做得很好的同行，她有个习惯：见客户之前，一定会去洗手间照一下镜子。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">她说："我不是臭美，是怕自己有什么没注意到的地方，让客户看了减分。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">不用穿多贵的衣服，关键是干干净净、利利索索。</p>
+
+<strong style="font-weight: 700; color: #000; background-color: #fff3f3; padding: 0 2px;">第二件：你懂不懂规矩。</strong>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">该握手握手，该递名片递名片，该起身起身。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这些基本礼仪，做到位了，客户会觉得你靠谱。做不到位，客户会觉得你不专业。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我带过一个新人，有个毛病：跟客户聊天的时候，老爱挠耳朵。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">客户说两句，他挠一下。客户再说两句，他又挠一下。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我后来跟他说："你这个动作，客户看着很难受。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">他自己都没意识到。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">还有些人，喜欢打断客户说话。客户话还没说完，他就急着接话。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这种习惯，会让客户觉得你不尊重他。</p>
+
+<strong style="font-weight: 700; color: #000; background-color: #fff3f3; padding: 0 2px;">第三件：你会不会说话。</strong>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这里说的"会说话"，不是让你能说会道，是让你说话有质感。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">什么叫有质感？</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">语气温和，别生硬。逻辑清楚，有层次。不说空话，不吹牛。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我见过有些业务员，一开口就是："我们这个产品特别好，收益特别高，您一定要买。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">客户听了什么感觉？像被推销。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">还有些人，客户问一个问题，他答非所问，扯了一堆别的。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">客户问的是A，你回答的是B，这叫不专业。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">会说话的人，是能听懂客户在问什么，然后对症下药。</p>
+
+<strong style="font-weight: 700; color: #000; background-color: #fff3f3; padding: 0 2px;">第四件：你的表情自不自然。</strong>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">爱笑的人，运气真的不会差。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">你面带微笑，客户会不自觉地放松。你面色冰冷，客户会下意识地防备。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">我认识一个女同事，业绩一直很好。她有个特点：脸上总是挂着笑。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">不是那种假笑，是真的开心的那种笑。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">客户跟她聊天，会觉得很舒服。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">有人问她怎么做到的。她说："我是真的喜欢这份工作，喜欢跟客户聊天。"</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这个没法装。你喜不喜欢，客户能感觉到。</p>
+
+<h2 style="font-size: 18px; font-weight: 700; color: #c41230; line-height: 1.4; margin: 20px 0 12px; padding-left: 10px; border-left: 3px solid #c41230;">这四件事，全在你自己手里</h2>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">说实话，做保险这行，能不能签单，很多事你控制不了。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">客户的需求、预算、决策周期，这些你没法左右。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">但有一件事，百分之百在你自己手里，就是你给客户的第一印象。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">干不干净，懂不懂规矩，会不会说话，表情自不自然。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">这四件事，用点心就能做好。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">别让客户还没听你讲方案，就已经在心里把你淘汰了。</p>
+
+<p style="margin: 12px 0; line-height: 1.6; color: #1a1a1a; text-align: justify;">—END—</p>
+
+<div style="margin-top: 40px; padding: 20px; background: #f8f9fa; border-radius: 8px;">
+  <p style="margin: 0 0 10px 0; font-size: 14px; color: #333; font-weight: bold;">先机哥</p>
+  <p style="margin: 0 0 15px 0; font-size: 13px; color: #666; line-height: 1.6;">500人团队操盘手,专注保险营销实战与AI工具。</p>
+  <p style="margin: 0 0 8px 0; font-size: 13px; color: #666;">👆 关注获取:</p>
+  <p style="margin: 0; font-size: 13px; color: #666; line-height: 1.8;">
+    • 团队管理方法<br>
+    • 客户经营技巧<br>
+    • AI效率工具
+  </p>
+</div>
+
+<div style="margin-top: 20px; padding: 15px; background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%); border-radius: 8px;">
+  <p style="margin: 0 0 10px 0; font-size: 14px; color: #c41230; font-weight: bold; text-align: center;">💡 觉得有用?</p>
+  <p style="margin: 0; font-size: 13px; color: #666; line-height: 1.8;">
+    → 点"在看"让更多人看到<br>
+    → 转发给需要的朋友<br>
+    → 留言聊聊你的实战经验
+  </p>
+</div>
+
+</div>
+</body>
+</html>
